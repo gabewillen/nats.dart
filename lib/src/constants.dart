@@ -1,0 +1,23 @@
+const String version = '0.1.0';
+const String lang = 'dart';
+const String defaultUrl = 'nats://127.0.0.1:4222';
+const int defaultPort = 4222;
+const int defaultMaxReconnect = 60;
+const int defaultReconnectWait = 2; // Seconds
+const int defaultReconnectJitterMs = 100; // Milliseconds
+const int defaultReconnectJitterTlsMs = 1000; // Milliseconds
+const int defaultTimeout = 2; // Seconds
+const int defaultDrainTimeout = 30; // Seconds
+const int defaultFlusherTimeout = 60; // Seconds
+const int defaultPingInterval = 2; // Minutes
+const int defaultMaxPingsOut = 2;
+const int defaultMaxChanLen = 64 * 1024; // 64k
+const int defaultReconnectBufSize = 8 * 1024 * 1024; // 8MB
+const int requestChanLen = 8;
+const int defaultSubPendingMsgsLimit = 500000;
+const int defaultSubPendingBytesLimit = 64 * 1024 * 1024; // 64MB
+const String defaultInboxPrefix = '_INBOX';
+
+const String crlf = '\r\n';
+const int cr = 13;
+const int lf = 10;
